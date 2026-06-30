@@ -1,0 +1,5 @@
+#ifndef LAB2_CUBE_INIT_STRUCTURE_H
+#define LAB2_CUBE_INIT_STRUCTURE_H
+#include <glm/glm.hpp>
+
+#endif //LAB2_CUBE_INIT_STRUCTURE_H

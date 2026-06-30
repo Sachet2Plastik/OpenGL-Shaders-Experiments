@@ -1,0 +1,20 @@
+#version 440
+
+layout(location=0) in vec3 coord3d;
+layout(location=1) in vec3 normals;
+
+uniform mat4 model;
+uniform mat4 view;
+uniform mat4 projection;
+uniform mat4 mvp;
+uniform mat3 normalMatrix;
+
+out vec3 position;
+out vec3 normal;
+
+void main() {
+    position = vec3(model * vec4(coord3d,1.0));
+    normal = normalMatrix * normals;
+
+    gl_Position = mvp * vec4(coord3d, 1.0);
+}
